@@ -1,0 +1,39 @@
+# .gitignore
+
+# 1. Node.js dependencies and artifacts
+/node_modules
+/dist
+npm-debug.log
+.npm/
+.nvmrc
+# Optional: yarn v1
+yarn-error.log
+# Optional: pnpm
+/pnpm-lock.yaml
+
+# 2. Environment Variables and Secrets
+# THIS IS CRITICAL for security. Do NOT commit your API keys or database credentials.
+.env
+.env.local
+.env.production
+
+# 3. Development and Editor Files
+.vscode/
+.idea/
+*.log
+*.tsbuildinfo
+
+# 4. Docker Files (Optional, remove if you want to commit your Dockerfile/Compose)
+# If you used the build pattern, the docker-compose.yml and Dockerfile
+# should generally be committed, but this prevents temporary files.
+# docker-compose.override.yml
+# *.swp
+
+# 5. MongoDB/Database Artifacts
+# If you were running MongoDB locally (not Atlas), this would exclude data files
+/data/db
+/dump
+
+# 6. Windows/macOS/Linux system files
+Thumbs.db
+.DS_Store

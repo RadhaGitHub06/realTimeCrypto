@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Real-Time Crypto Price Monitor & Alerts</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <h1>Real-Time Crypto Monitor 📈</h1>
+    
+    <div id="prices">
+        <p>Connecting to server and fetching prices...</p>
+    </div>
+    
+    <hr>
+
+    <h2>Set New Alert</h2>
+    <form id="alertForm">
+        <label for="cryptoId">Crypto:</label>
+        <select id="cryptoId" name="cryptoId">
+            <option value="bitcoin">Bitcoin (BTC)</option>
+            <option value="ethereum">Ethereum (ETH)</option>
+            <option value="ripple">Ripple (XRP)</option>
+        </select>
+        
+        <label for="condition">Condition:</label>
+        <select id="condition" name="condition">
+            <option value="greater_than">Price is GREATER THAN</option>
+            <option value="less_than">Price is LESS THAN</option>
+        </select>
+        
+        <label for="targetPrice">Target Price (USD):</label>
+        <input type="number" id="targetPrice" name="targetPrice" step="0.01" required>
+        
+        <button type="submit">Set Alert</button>
+    </form>
+
+    <hr>
+
+    <h2>Alerts Log</h2>
+    <ul id="alertsLog">
+        </ul>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
