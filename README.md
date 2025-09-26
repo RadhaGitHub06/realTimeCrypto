@@ -1,4 +1,3 @@
-Creating a comprehensive README is the final step to document your project effectively. Here is a professional and detailed README document for your Real-Time Cryptocurrency Price Monitoring and Alerting System.
 
 📈 Real-Time Cryptocurrency Price Monitor & Alerting System
 This is a full-stack application built using Node.js, Express, Socket.IO, and MongoDB, designed to fetch real-time cryptocurrency prices, implement efficient caching, and send instant alerts when user-defined price criteria are met.
